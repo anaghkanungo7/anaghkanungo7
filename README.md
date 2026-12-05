@@ -6,17 +6,6 @@ I'm **Anagh Kanungo** — CS & Finance grad from NYU, building at the intersecti
 - 🇮🇳 From India
 - 🎸 Love playing and listening to music
 
-### Live Products
-
-| Product | Link |
-|---------|------|
-| Hosted Claws | [hostedclaws.com](https://hostedclaws.com) |
-| SVG Genie | [svggenie.com](https://svggenie.com) |
-| Generator Calls | [generatorcalls.com](https://generatorcalls.com) |
-| Rehearsal Lab | [rehearsallab.com](https://rehearsallab.com) |
-| FitTrack | iOS App |
-| PhotoAlike | iOS App |
-
 ### Personal Website
 
 🌐 [anaghkanungo.com](https://anaghkanungo.com)
